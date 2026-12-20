@@ -8,3 +8,5 @@ Entry for https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-re
 Referral: https://make.fun/r/azvxp61m
 
 main.py writes the entry text to /output/entry.txt.
+
+The review gives a five-star rating to a clock with an expensive convenience: its nine-minute snooze. The 6:30 siren sets up a successful wake-up, then the repeated “got me out of” turns that success into losing a job. The specific setting and snooze interval keep the joke about this bedside clock, while the final word carries the consequence.
